@@ -1,0 +1,2 @@
+first run this command -> python app.py
+then go to this url ->http://localhost:6969/frontend
